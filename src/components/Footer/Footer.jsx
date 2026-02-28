@@ -14,7 +14,6 @@ const Footer = () => {
                 </div>
 
                 <div className="footer-center">
-                    <p>Built with <span className="heart">♥</span> using React & Vite</p>
                     <p className="copyright">© {year} Jilson Saji Varghese. All rights reserved.</p>
                 </div>
 
